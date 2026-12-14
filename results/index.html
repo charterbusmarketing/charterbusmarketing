@@ -1,6 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1T3D2Z4DZB"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-1T3D2Z4DZB');
+window.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest && e.target.closest('a[href]'); if (!a) return;
+  var h = a.href || '';
+  if (h.indexOf('calendly.com') > -1) gtag('event', 'book_call_click', { link_url: h, page_path: location.pathname });
+  else if (h.indexOf('wa.me') > -1) gtag('event', 'whatsapp_click', { page_path: location.pathname });
+}, true);
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Results | Charter Bus Marketing</title>
