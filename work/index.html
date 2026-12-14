@@ -10,7 +10,7 @@
 <meta property="og:title" content="Our Work | Charter Bus Marketing">
 <meta property="og:description" content="Websites and homepage designs built for charter bus, school bus and coach operators.">
 <meta property="og:url" content="https://charterbusmarketing.com/work">
-<meta property="og:image" content="https://charterbusmarketing.com/work/img/design-charter-brand.webp">
+<meta property="og:image" content="https://charterbusmarketing.com/work/img/design-charter-national.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
@@ -57,6 +57,12 @@
   .grid.two{grid-template-columns:repeat(2,1fr)}
   .grid.three{grid-template-columns:repeat(3,1fr)}
 
+  .grid.one{grid-template-columns:1fr}
+  .card.wide{flex-direction:row}
+  .card.wide .shot{flex:0 0 58%;aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line)}
+  .card.wide .body{padding:32px 34px;justify-content:center}
+  .card.wide h3{font-size:30px}
+  @media (max-width:960px){.card.wide{flex-direction:column}.card.wide .shot{flex:none;aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}}
   .card{background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(32,30,29,.35);display:flex;flex-direction:column}
   .shot{position:relative;background:#e9dfcd;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line)}
   .shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s ease}
@@ -138,26 +144,18 @@
   <section class="group">
     <div class="wrap">
       <div class="group-head">
-        <h2>Full websites</h2>
-        <p>Complete multi-page sites: home, services, fleet, safety, FAQ and quote.</p>
+        <h2>Full website</h2>
+        <p>A complete multi-page site: home, services, cities, fleet, safety and pricing.</p>
       </div>
-      <div class="grid two">
-        <article class="card">
-          <div class="shot"><span class="tag">Full website · 12 pages</span><img src="/work/img/design-charter-brand.webp" alt="Charter bus brand website homepage design" loading="lazy"></div>
+      <div class="grid one">
+        <article class="card wide">
+          <div class="shot"><span class="tag">Full website · 21 pages</span><img src="/work/img/design-charter-national.webp" alt="Charter bus company full website design" loading="lazy"></div>
           <div class="body">
-            <div class="where">Nationwide</div>
-            <h3>Charter bus brand</h3>
-            <p>A bold, dark brand with an instant quote form in the hero. It has separate pages for weddings, corporate, school, church, private and long-distance trips, plus fleet, safety &amp; pricing, reviews and quote.</p>
-            <div class="pills"><span>Charter bus</span><span>12 pages</span><span>Desktop + phone</span></div>
-          </div>
-        </article>
-        <article class="card">
-          <div class="shot"><span class="tag">Full website · 6 pages</span><img src="/work/img/design-school-bus.webp" alt="School bus rental website homepage design" loading="lazy"></div>
-          <div class="body">
-            <div class="where">School bus rentals · NY, NJ, MD, Boston, Chicago</div>
-            <h3>School bus rental company</h3>
-            <p>A warm, friendly site for classic yellow school bus rentals: field trips, weddings, film shoots and corporate outings. Pages cover occasions, fleet &amp; pricing, safety, FAQ and contact.</p>
-            <div class="pills"><span>School bus</span><span>6 pages</span><span>Desktop + phone</span></div>
+            <div class="where">Nationwide charter service</div>
+            <h3>Charter bus company</h3>
+            <p>A clean, light charter site with the quote form right beside the headline, Google and Trustpilot ratings up top, and a sticky call-and-quote bar on every page.</p>
+            <p>It has a page for each service (corporate, weddings, schools, church, airport and more), a page for every city served, plus fleet, safety and pricing.</p>
+            <div class="pills"><span>Charter bus</span><span>21 pages</span><span>Desktop + phone</span></div>
           </div>
         </article>
       </div>
