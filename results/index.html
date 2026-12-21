@@ -43,7 +43,7 @@ window.addEventListener('click', function (e) {
 
   header{position:sticky;top:0;z-index:10;background:rgba(245,234,216,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 20px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.2px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 20px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.2px}
   .logo .mark{width:34px;height:34px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
   .logo .mark svg{width:18px;height:18px}
   .logo b{font-weight:600;color:var(--orange)}
@@ -57,7 +57,7 @@ window.addEventListener('click', function (e) {
 
   .hero{padding:84px 0 40px}
   .eyebrow{font:600 12px/1 Archivo,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--orange)}
-  h1{font:600 clamp(48px,7vw,84px)/0.98 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-1.2px;margin:18px 0 22px}
+  h1{font:500 clamp(48px,7vw,84px)/0.98 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-1.2px;margin:18px 0 22px}
   h1 span{color:var(--orange)}
   .lede{max-width:640px;font-size:19px;color:var(--muted)}
   .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
@@ -66,7 +66,7 @@ window.addEventListener('click', function (e) {
 
   section.group{padding:44px 0 20px}
   .group-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:28px}
-  h2{font:600 34px/1.1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.3px}
+  h2{font:500 34px/1.1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.3px}
   .group-head p{color:var(--muted);font-size:15px}
   .grid{display:grid;gap:26px}
   .grid.two{grid-template-columns:repeat(2,1fr)}
@@ -79,7 +79,7 @@ window.addEventListener('click', function (e) {
   .tag{position:absolute;top:14px;left:14px;font:600 11px/1 Archivo,sans-serif;letter-spacing:1px;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:var(--ink);color:#fff}
   .tag.home{background:#fff;color:var(--ink)}
   .body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
-  h3{font:600 24px/1.15 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.2px}
+  h3{font:500 24px/1.15 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.2px}
   .where{font:600 12px/1 Archivo,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--orange)}
   .body p{color:var(--muted);font-size:15px}
   .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
@@ -132,7 +132,7 @@ window.addEventListener('click', function (e) {
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
   .stats div{background:rgba(255,255,255,.65);border-radius:12px;padding:12px}
   .case.small .stats div{background:var(--cream)}
-  .stats b{display:block;font:600 28px/1.05 Oswald,sans-serif}
+  .stats b{display:block;font:500 28px/1.05 Oswald,sans-serif}
   .stats span{display:block;font-size:12.5px;line-height:1.35;color:var(--muted);margin-top:4px}
   .case ul{padding-left:18px;display:flex;flex-direction:column;gap:7px;font-size:15px;color:var(--ink)}
   .early{margin-top:16px;background:rgba(255,255,255,.7);border-radius:12px;padding:12px 14px;font-size:14.5px}
@@ -146,11 +146,11 @@ window.addEventListener('click', function (e) {
   .results{margin-top:22px;border:2px dashed var(--line);border-radius:18px;padding:20px 22px}
   .pending{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
   .pending div{background:var(--cream);border-radius:12px;padding:12px}
-  .pending b{display:block;font:600 26px/1 Oswald,sans-serif;color:rgba(32,30,29,.35)}
+  .pending b{display:block;font:500 26px/1 Oswald,sans-serif;color:rgba(32,30,29,.35)}
   .pending span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px}
   .note{font-size:13.5px;color:var(--muted);margin-top:12px}
   .method>div{background:var(--paper);border-radius:18px;padding:22px}
-  .method b{font:600 20px/1.2 Oswald,sans-serif;text-transform:uppercase;display:block;margin-bottom:6px}
+  .method b{font:500 20px/1.2 Oswald,sans-serif;text-transform:uppercase;display:block;margin-bottom:6px}
   .method p{color:var(--muted);font-size:15px}
   @media (max-width:960px){
     .ba,.shots.two,.shots.three{grid-template-columns:1fr}
@@ -172,7 +172,7 @@ header.sh-head{position:static;background:transparent;backdrop-filter:none;borde
 .sh-head a,.sh-menu a{text-decoration:none}
 .sh-head .sh-in{max-width:1240px;margin:0 auto;padding:20px clamp(18px,3vw,32px);display:flex;align-items:center;justify-content:space-between;gap:14px 24px}
 .sh-logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
-.sh-mark{flex:none;width:46px;height:46px;border-radius:50%;background:#ba7545;display:flex;align-items:center;justify-content:center}
+.sh-mark{flex:none;width:46px;height:46px;border-radius:50%;background:#c67139;display:flex;align-items:center;justify-content:center}
 .sh-word{font-family:Oswald,sans-serif;font-weight:500;font-size:26px;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .sh-nav{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;font-size:15px;font-weight:600}
 .sh-nav a{text-decoration:none;color:#201e1d}
@@ -188,25 +188,26 @@ header.sh-head{position:static;background:transparent;backdrop-filter:none;borde
 .sh-mm-close{width:44px;height:44px;background:transparent;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer}
 .sh-mm-nav{display:flex;flex-direction:column;margin-top:22px}
 .sh-mlink{font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:34px;line-height:1.22;text-decoration:none;color:#ffffff}
-.sh-mlink.on{color:#e9a87a}
-.sh-mm-label{margin:28px 0 12px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#e9a87a}
+.sh-mlink.on{color:#f6a06b}
+.sh-mm-label{margin:28px 0 12px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#f6a06b}
 .sh-mm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
 .sh-mm-grid a{font-size:15px;color:#ffffff;text-decoration:none}
 .sh-mm-btns{display:flex;flex-direction:column;gap:12px;margin-top:28px}
 .sh-mm-btns a{text-align:center;padding:16px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase}
-.sh-mm-audit{background:#ba7545;color:#ffffff}.sh-mm-call{background:#ffffff;color:#201e1d}
+.sh-mm-audit{background:#c67139;color:#ffffff}.sh-mm-call{background:#ffffff;color:#201e1d}
 .sh-mm-note{margin:14px 0 0;text-align:center;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#c0b6a5}
 @media (max-width:900px){.sh-nav{display:none}.sh-burger{display:flex}.sh-head .sh-in{padding:14px 18px}.sh-mark{width:40px;height:40px}.sh-word{font-size:20px}}
 body.menu-open{overflow:hidden}
 @media (max-width:380px){.sh-word{font-size:17px}.sh-logo{gap:9px}}
 </style>
+<style id="sh-foot-css">footer.sh-foot a:hover{color:#f6a06b!important}footer.sh-foot a:focus-visible{outline:2px solid #f6a06b;outline-offset:2px}</style>
 </head>
 <body>
-<header class="sh-head"><div class="sh-in"><a href="/" class="sh-logo" aria-label="Charter Bus Marketing home"><span class="sh-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10H3z"></path><path d="M3 10h18M9 4v6M15 4v6"></path><circle cx="7.5" cy="17.5" r="1.8"></circle><circle cx="16.5" cy="17.5" r="1.8"></circle></svg></span><span class="sh-word" style="color:#201e1d">CHARTERBUS<span style="color:#ba7545">MARKETING</span></span></a>
+<header class="sh-head"><div class="sh-in"><a href="/" class="sh-logo" aria-label="Charter Bus Marketing home"><span class="sh-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10H3z"></path><path d="M3 10h18M9 4v6M15 4v6"></path><circle cx="7.5" cy="17.5" r="1.8"></circle><circle cx="16.5" cy="17.5" r="1.8"></circle></svg></span><span class="sh-word" style="color:#201e1d">CHARTERBUS<span style="color:#c67139">MARKETING</span></span></a>
 <nav class="sh-nav" aria-label="Main"><a href="/offshore-teams">Offshore teams</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/results" aria-current="page">Results</a><a href="/work">Our work</a><a href="/about">About</a><a href="https://calendly.com/mandy-charterbus/30min" class="sh-cta">Book a free call</a></nav>
 <button type="button" class="sh-burger" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"></path></svg></button>
 </div></header>
-<div id="mmenu" class="sh-menu" hidden><div class="sh-mm-top"><a href="/" class="sh-logo" aria-label="Charter Bus Marketing home"><span class="sh-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10H3z"></path><path d="M3 10h18M9 4v6M15 4v6"></path><circle cx="7.5" cy="17.5" r="1.8"></circle><circle cx="16.5" cy="17.5" r="1.8"></circle></svg></span><span class="sh-word" style="color:#ffffff">CHARTERBUS<span style="color:#e9a87a">MARKETING</span></span></a><button type="button" class="sh-mm-close" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div id="mmenu" class="sh-menu" hidden><div class="sh-mm-top"><a href="/" class="sh-logo" aria-label="Charter Bus Marketing home"><span class="sh-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10H3z"></path><path d="M3 10h18M9 4v6M15 4v6"></path><circle cx="7.5" cy="17.5" r="1.8"></circle><circle cx="16.5" cy="17.5" r="1.8"></circle></svg></span><span class="sh-word" style="color:#ffffff">CHARTERBUS<span style="color:#f6a06b">MARKETING</span></span></a><button type="button" class="sh-mm-close" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
 <nav class="sh-mm-nav" aria-label="Mobile"><a href="/" class="sh-mlink">Home</a><a href="/offshore-teams" class="sh-mlink">Offshore teams</a><a href="/services" class="sh-mlink">Services</a><a href="/pricing" class="sh-mlink">Pricing</a><a href="/results" class="sh-mlink on">Results</a><a href="/work" class="sh-mlink">Our work</a><a href="/process" class="sh-mlink">How we work</a><a href="/about" class="sh-mlink">About</a><a href="/faq" class="sh-mlink">FAQ</a></nav>
 <p class="sh-mm-label">Top services</p><div class="sh-mm-grid"><a href="/services">Google Ads &amp; PPC</a><a href="/offshore-teams">Offshore teams</a><a href="/services">CRM setup</a><a href="/offshore-teams">Dispatch support</a><a href="/work">Website design</a><a href="/services">Process optimization</a></div>
 <div class="sh-mm-btns"><a href="/contact" class="sh-mm-audit">Get a free audit →</a><a href="tel:+14846260126" class="sh-mm-call">Call +1 (484) 626-0126</a></div>
@@ -387,12 +388,7 @@ body.menu-open{overflow:hidden}
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Charter Bus Marketing · by Manish Kumar</span>
-    <span><a href="mailto:hello@charterbusmarketing.com">hello@charterbusmarketing.com</a> · <a href="/work">Our work</a> · <a href="/">Home</a></span>
-  </div>
-</footer>
+<footer class="sh-foot" style="background:#201e1d;color:#ffffff;font-family:Archivo,system-ui,sans-serif;line-height:normal;margin:0;padding:0;border:0"><div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(18px,3vw,32px) 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:36px 24px"><div style="flex:2 1 300px;display:flex;flex-direction:column;gap:14px;max-width:440px"><span style="font-family:Oswald,sans-serif;font-weight:500;font-size:28px;letter-spacing:.01em;color:#ffffff">CHARTERBUS<span style="color:#f6a06b">MARKETING</span></span><p style="margin:0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.8)">Google Ads, websites and offshore dispatch, sales and billing teams for US charter bus and limo companies.</p><a href="mailto:hello@charterbusmarketing.com" style="color:#f6a06b;font-size:16px;font-weight:600;text-decoration:none;overflow-wrap:anywhere">hello@charterbusmarketing.com</a><a href="tel:+14846260126" style="color:#ffffff;font-size:15px;text-decoration:none">+1 (484) 626-0126</a></div><div style="flex:1 1 140px;display:flex;flex-direction:column;gap:12px"><p style="margin:0 0 4px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.62)">Services</p><a href="/services" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Google Ads &amp; PPC</a><a href="/offshore-teams" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Offshore teams</a><a href="/services" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">CRM setup</a><a href="/services" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Process optimization</a><a href="/offshore-teams" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Dispatch support</a><a href="/work" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Website design</a></div><div style="flex:1 1 140px;display:flex;flex-direction:column;gap:12px"><p style="margin:0 0 4px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.62)">Company</p><a href="/results" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Results</a><a href="/work" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Our work</a><a href="/pricing" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Pricing</a><a href="/process" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">How we work</a><a href="/about" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">About</a><a href="/faq" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">FAQ</a></div><div style="flex:1 1 140px;display:flex;flex-direction:column;gap:12px"><p style="margin:0 0 4px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.62)">Connect</p><a href="mailto:hello@charterbusmarketing.com" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Email</a><a href="https://calendly.com/mandy-charterbus/30min" target="_blank" rel="noopener" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Book a call</a><a href="tel:+14846260126" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">Call +1 (484) 626-0126</a><a href="https://wa.me/918860669691" target="_blank" rel="noopener" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">WhatsApp</a><a href="https://www.linkedin.com/in/chaurasiamanishh/" target="_blank" rel="noopener" style="color:#ffffff;font-size:15px;line-height:1.35;text-decoration:none">LinkedIn</a></div></div><div style="max-width:1240px;margin:0 auto;padding:0 clamp(18px,3vw,32px);box-sizing:border-box"><div style="border-top:1px solid rgba(255,255,255,.14);padding:18px 0 28px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;text-align:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6)"><span>© 2026 Charter Bus Marketing</span><span>charterbusmarketing.com</span></div></div></footer>
 
 <script>
 (function(){var m=document.getElementById('mmenu'),b=document.querySelector('.sh-burger'),c=document.querySelector('.sh-mm-close');
