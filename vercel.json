@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/(services|pricing|process|about|faq|contact)",
-      "destination": "/"
+      "destination": "/app"
     }
   ],
   "headers": [
@@ -42,6 +42,13 @@
           "value": "noindex, nofollow, noarchive"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/app",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
